@@ -2,7 +2,7 @@
 
 A small web app for doctors to keep patient records. You create an account, log in, and add patients to a list.
 
-This is my first project. I built it with [Elif](https://github.com/elif-sen) in the summer of 2022, during my first year at university. It started out as `report` and `miniereport`; this repo is the version we actually finished building on.
+This is my first project(uploaded because of nostalgia). I built it with [Elif](https://github.com/elif-sen) in the summer of 2022, during my first year at university. It started out as `report` and `miniereport`; this repo is the version we actually finished building on.
 
 ![Patient list](docs/patients.jpg)
 
