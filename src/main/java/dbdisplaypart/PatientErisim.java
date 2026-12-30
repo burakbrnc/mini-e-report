@@ -19,7 +19,7 @@ public class PatientErisim {
         Connection c = null;
         try {
             Class.forName("org.postgresql.Driver");
-            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/idpw", "postgres", "burak586a");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/idpw", "test", "test");
 
 
         } catch (ClassNotFoundException e) {
