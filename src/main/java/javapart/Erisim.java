@@ -19,7 +19,7 @@ public class Erisim {
         try {
             Class.forName("org.postgresql.Driver");
             Connection c = getConnection("jdbc:postgresql://localhost:5432/idpw",
-                    "postgres", "burak586a");
+                    "test", "test");
 
             String query = "select user_id, username,password from idpw where username=? and password=?";
             PreparedStatement pst = c.prepareStatement(query);

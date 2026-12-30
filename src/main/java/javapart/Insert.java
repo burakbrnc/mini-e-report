@@ -5,9 +5,6 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
     public class Insert {
-    private final String url = "jdbc:postgresql://localhost:5433/doctors-db";
-    private final String user = "postgres";
-    private final String pas = "test";
 
     private static final String INSERT_USERS_SQL = "INSERT INTO idpw" +
             "  (username, password) VALUES " +
@@ -21,7 +18,7 @@ import java.sql.SQLException;
                 Connection connection= null;
                 Class.forName("org.postgresql.Driver");
                 connection = DriverManager.getConnection("jdbc:postgresql://localhost:5432/idpw",
-                        "postgres", "burak586a") ;
+                        "test", "test") ;
 
              // Step 2:Create a statement using connection object
              PreparedStatement preparedStatement = connection.prepareStatement(INSERT_USERS_SQL);
